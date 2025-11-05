@@ -1,0 +1,1950 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2024-08-08 17:07+0330\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: de\n"
+
+#: src/screens/settings_notifications_advanced/custom_upcoming_time_setting.tsx:34
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:159
+msgid "10 min"
+msgstr "10 min"
+
+#: src/screens/settings_notifications_advanced/custom_upcoming_time_setting.tsx:35
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:163
+msgid "15 min"
+msgstr "15 min"
+
+#: src/screens/settings_notifications_advanced/custom_upcoming_time_setting.tsx:36
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:167
+msgid "30 min"
+msgstr "30 min"
+
+#: src/screens/settings_calculation/index.tsx:111
+msgid "30 minutes is added to Isha time during Ramadan in this method"
+msgstr "Bei dieser Methode werden während des Ramadan 30 Minuten zur Isha-Zeit hinzugefügt"
+
+#: src/screens/settings_notifications_advanced/custom_upcoming_time_setting.tsx:33
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:155
+msgid "5 min"
+msgstr "5 min"
+
+#: src/screens/settings_notifications_advanced/custom_upcoming_time_setting.tsx:37
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:171
+msgid "60 min"
+msgstr "60 min"
+
+#: src/screens/settings_notifications_advanced/custom_upcoming_time_setting.tsx:38
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:175
+msgid "90 min"
+msgstr "90 min"
+
+#: src/constants/notification.ts:25
+msgid "ADHAN_CHANNEL_NAME"
+msgstr "Adhan"
+
+#: src/screens/settings_calculation_advanced/index.tsx:139
+msgid "Abyad"
+msgstr "Abyad"
+
+#: src/screens/qibla_finder_compass/accuracy_indicator.tsx:37
+msgid "Accuracy"
+msgstr "Genauigkeit"
+
+#: fastlane/update/update.ts:41
+#: website/src/_includes/home.tsx:79
+msgid "Ad-Free"
+msgstr "Frei von Werbung"
+
+#: src/screens/settings_fix_common_problems/adaptive_charging_toggle.tsx:15
+msgid "Adaptive Charging"
+msgstr "Adaptives Laden"
+
+#: src/components/audio_picker.tsx:408
+#: src/components/new_audio_dialog.tsx:60
+#: src/screens/settings_adhan/index.tsx:244
+msgid "Add"
+msgstr "Hinzufügen"
+
+#: src/screens/settings_adhan/index.tsx:214
+#: src/screens/settings_adhan/index.tsx:222
+msgid "Add Custom Adhan"
+msgstr "Benutzerdefinierten Adhan hinzufügen"
+
+#: src/components/new_audio_dialog.tsx:40
+msgid "Add Custom Audio"
+msgstr "Benutzerdefiniertes Audio hinzufügen"
+
+#: src/screens/settings_reminders/index.tsx:80
+msgid "Add Reminder"
+msgstr "Erinnerung hinzufügen"
+
+#: src/screens/qada_counter/index.tsx:89
+msgid "Add new counter"
+msgstr "Neuen Zähler hinzufügen"
+
+#: src/screens/favorite_locations/index.tsx:118
+msgid "Add new location"
+msgstr "Neuen Standort hinzufügen"
+
+#: src/screens/fullscreen_alarm/index.tsx:64
+msgid "Adhan"
+msgstr "Adhan"
+
+#: src/screens/settings_adhan/index.tsx:140
+msgid "Adhan audio file is not downloaded yet"
+msgstr "Die Adhan-Audiodatei wurde noch nicht heruntergeladen"
+
+#: src/screens/settings_calculation/index.tsx:120
+msgid "Adjustments"
+msgstr "Einstellungen"
+
+#: src/components/advanced_custom_adhan_toggle.tsx:16
+#: src/screens/settings_fix_common_problems/index.tsx:119
+msgid "Advanced"
+msgstr "Erweitert"
+
+#: src/screens/settings_calculation/index.tsx:126
+msgid "Advanced Calculation Settings"
+msgstr "Erweiterte Berechnungseinstellungen"
+
+#: src/screens/settings_notifications/index.tsx:80
+msgid "Advanced Settings"
+msgstr "Erweiterte Einstellungen"
+
+#: src/screens/settings_calculation_advanced/index.tsx:138
+msgid "Ahmer"
+msgstr "Ahmer"
+
+#. Don't translate Al-Azan name
+#: website/src/_includes/home.tsx:36
+#: website/src/_includes/privacy-policy.tsx:13
+msgid "Al-Azan"
+msgstr "Al-Azan"
+
+#. Max. 30 characters
+#: fastlane/update/update.ts:27
+msgid "Al-Azan - Prayer Times"
+msgstr "Al-Azan - Gebetszeiten"
+
+#: website/src/_includes/privacy-policy.tsx:61
+msgid "Al-Azan is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more details."
+msgstr "Al-Azan wird in der Hoffnung verteilt, dass es nützlich ist, aber OHNE JEGLICHE GARANTIE; sogar ohne die implizite Garantie der MARKTREIFE oder der EIGNUNG FÜR EINEN BESTIMMTEN ZWECK. Weitere Einzelheiten finden sie in der GNU Affero General Public License."
+
+#: website/src/_includes/privacy-policy.tsx:56
+msgid "Al-Azan is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License (v3.0) as published by the Free Software Foundation."
+msgstr "Al-Azan ist freie Software: Sie können sie unter den Bedingungen der GNU Affero General Public License (v3.0), wie von der Free Software Foundation veröffentlicht, weitergeben und/oder verändern."
+
+#: src/utils/permission.ts:177
+msgid "Alarms Permission"
+msgstr "Erlaubnis für Alarme"
+
+#: website/src/_includes/privacy-policy.tsx:39
+msgid "All data provided to Al-Azan is only stored locally in your device. Your data is not uploaded anywhere. The developers of Al-Azan do not have access to it. Your data is not shared with any third parties. Al-Azan does not include any advertisement libraries or any 3rd party tracking (analytics) code, such as Google Analytics or Facebook SDK."
+msgstr "Alle an Al-Azan übermittelten Daten werden nur lokal auf ihrem Gerät gespeichert. Ihre Daten werden nirgendwo hochgeladen. Die Entwickler von Al-Azan haben keinen Zugriff auf ihre Daten. Ihre Daten werden nicht an Dritte weitergegeben. Al-Azan enthält keine Werbebibliotheken oder Tracking- bzw. Analyse-Werkzeuge von Drittanbietern, wie z. B. Google Analytics oder Facebook SDK."
+
+#: src/screens/settings_adhan/index.tsx:77
+msgid "An error occured while playing the current track"
+msgstr "Bei der Wiedergabe des aktuellen Titels ist ein Fehler aufgetreten"
+
+#: fastlane/update/update.ts:39
+#: website/src/_includes/home.tsx:77
+msgid "App features"
+msgstr "Features der App"
+
+#: src/screens/settings_display/calendar_lunar_settings.tsx:31
+msgid "Arabic"
+msgstr "Arabisch"
+
+#: src/screens/settings_adhan/adhan_list_item.tsx:103
+msgid "Are you sure you want to delete \"{0}\" ?"
+msgstr "Sind Sie sicher, dass Sie \"{0}\" löschen wollen? ?"
+
+#: src/utils/dialogs.ts:11
+msgid "Are you sure you want to delete \"{itemName}\" ?"
+msgstr "Sind Sie sicher, dass Sie \"{itemName}\" löschen wollen?"
+
+#: src/utils/dialogs.ts:12
+msgid "Are you sure you want to delete this?"
+msgstr "Sind Sie sicher, dass Sie dies löschen wollen?"
+
+#: src/screens/settings_calculation_advanced/index.tsx:88
+msgid "Asr Calculation"
+msgstr "Asr-Berechnung"
+
+#: src/screens/settings_display/hide_prayer_settings.tsx:31
+msgid "At least one prayer time must be shown"
+msgstr "Mindestens eine Gebetszeit muss angezeigt werden"
+
+#: src/screens/intro/intro.tsx:118
+#: src/screens/settings_calculation/calendar_settings.tsx:44
+#: src/utils/ramadan.ts:74
+#: src/utils/ramadan.ts:95
+#: website/src/_includes/privacy-policy.tsx:48
+msgid "Attention"
+msgstr "Achtung"
+
+#: src/screens/settings_calculation_advanced/index.tsx:42
+msgid "Auto (Default)"
+msgstr "Automatisch (Standard)"
+
+#: src/screens/settings_notifications/bypass_dnd_setting.tsx:26
+msgid "Bypass \"Do Not Disturb\"?"
+msgstr "Soll der Hinweis \"Bitte nicht stören\" umgangen werden?"
+
+#: src/screens/settings_calculation/index.tsx:96
+msgid "Calculating Adhan has many different methods. Each method provides different results. It is your responsibility to search and use the right method."
+msgstr "Für die Berechnung des Adhan gibt es viele verschiedene Methoden. Jede Methode liefert unterschiedliche Ergebnisse. Es liegt in Ihrer Verantwortung, die richtige Methode zu finden und auszuwählen."
+
+#: src/screens/intro/intro.tsx:32
+msgid "Calculation"
+msgstr "Berechnung"
+
+#: src/screens/settings_calculation/index.tsx:98
+#: src/screens/settings_calculation/index.tsx:100
+msgid "Calculation Method"
+msgstr "Berechnungsmethode"
+
+#: src/screens/settings_calculation/calendar_settings.tsx:21
+msgid "Calendar"
+msgstr "Kalender"
+
+#: src/components/new_audio_dialog.tsx:57
+#: src/screens/favorite_locations/edit_favorite_location_modal.tsx:106
+#: src/screens/favorite_locations/edit_favorite_location_modal.tsx:145
+#: src/screens/qada_counter/edit_counter_modal.tsx:120
+#: src/screens/qada_counter/edit_counter_modal.tsx:167
+#: src/screens/settings_adhan/index.tsx:241
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:127
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:305
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: src/tasks/set_pre_alarm.ts:60
+msgid "Cancel Alarm"
+msgstr "Alarm abbrechen"
+
+#: src/screens/settings_adhan/adhan_list_item.tsx:183
+msgid "Cancel download"
+msgstr "Download abbrechen"
+
+#: src/screens/settings_calculation_advanced/index.tsx:90
+msgid "Choose Asr Calculation Madhab"
+msgstr "Asr-Berechnung auswählen"
+
+#: src/screens/settings_calculation/index.tsx:101
+#: src/screens/settings_notifications/vibration_setting.tsx:25
+msgid "Choose Calculation Method"
+msgstr "Berechnungsmethode auswählen"
+
+#: src/screens/settings_calculation_advanced/index.tsx:68
+msgid "Choose High Latitude Setting"
+msgstr "Hohen Breitengrad festlegen"
+
+#: src/screens/settings_display/language_settings.tsx:112
+msgid "Choose Language"
+msgstr "Sprache auswählen"
+
+#: src/screens/settings_calculation_advanced/index.tsx:104
+msgid "Choose Polar Resolution"
+msgstr "Polarauflösung auswählen"
+
+#: src/screens/settings_calculation_advanced/index.tsx:133
+msgid "Choose Shafaq method"
+msgstr "Shafaq-Methode auswählen"
+
+#: src/screens/settings_calculation_advanced/index.tsx:38
+msgid "Choose calculation rounding method"
+msgstr "Wählen Sie eine Rundungsmethode aus"
+
+#: src/screens/settings_calculation/calendar_settings.tsx:26
+#: src/screens/settings_display/calendar_secondary_settings.tsx:26
+msgid "Choose calendar type"
+msgstr "Kalendertyp auswählen"
+
+#: src/screens/settings_display/calendar_lunar_settings.tsx:26
+msgid "Choose lunar calendar language"
+msgstr "Sprache des Mondkalenders auswählen"
+
+#: src/screens/settings_calculation_advanced/index.tsx:51
+msgid "Choose midnight calculation method"
+msgstr "Berechnungsmethode für Mitternacht wählen"
+
+#: src/screens/settings_display/number_format_settings.tsx:24
+msgid "Choose numbering system"
+msgstr "Nummerierungssystem auswählen"
+
+#: src/screens/settings_widget/city_name_pos_settings.tsx:22
+msgid "Choose which calendar to replace"
+msgstr "Wählen Sie den zu ersetzenden Kalender"
+
+#: src/screens/settings_location/location_search.tsx:97
+#: src/screens/settings_location/location_search.tsx:100
+msgid "City/Area"
+msgstr "Stadt/Gebiet"
+
+#: src/screens/settings_location/location_coordinates.tsx:122
+msgid "Clear the coordinates"
+msgstr "Koordinaten löschen"
+
+#: src/screens/settings_location/location_search.tsx:119
+msgid "Clear the location"
+msgstr "Standort löschen"
+
+#: src/screens/settings_location/location_coordinates.tsx:69
+msgid "Clipboard data does not contain coordinates"
+msgstr "Die Zwischenablage enthält keine Koordinaten"
+
+#: src/screens/settings_calculation/calc_params_box.tsx:145
+msgid "Close"
+msgstr "Schließen"
+
+#: src/screens/settings_calculation_advanced/index.tsx:115
+msgid "Closest City"
+msgstr "Nächstgelegene Stadt"
+
+#: src/screens/settings_calculation_advanced/index.tsx:119
+msgid "Closest Date"
+msgstr "Nächstes Datum"
+
+#: src/screens/qibla_finder_map/index.tsx:242
+msgid "Compass Lock"
+msgstr "Kompass-Sperre"
+
+#: src/screens/qibla_finder_compass/accuracy_indicator.tsx:14
+msgid "Compass sensor unavailable"
+msgstr "Der Kompass-Sensor ist nicht verfügbar"
+
+#: src/screens/favorite_locations/edit_favorite_location_modal.tsx:144
+#: src/screens/qada_counter/edit_counter_modal.tsx:166
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:304
+msgid "Confirm"
+msgstr "Bestätigen"
+
+#: src/screens/settings_notifications/vibration_setting.tsx:30
+msgid "Continuous"
+msgstr "Kontinuierlich"
+
+#: src/screens/settings_location/gps_button.tsx:30
+msgid "Coordinates updated"
+msgstr "Die Koordinaten wurden aktualisiert"
+
+#: src/screens/settings_reminders/index.tsx:44
+msgid "Copy"
+msgstr "Kopieren"
+
+#: src/screens/qada_counter/edit_counter_modal.tsx:145
+msgid "Count"
+msgstr "Zählen"
+
+#: src/screens/settings_location/location_search.tsx:78
+#: src/screens/settings_location/location_search.tsx:81
+msgid "Country"
+msgstr "Land"
+
+#: src/adhan/calculation_methods.ts:14
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:178
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+#: src/screens/settings_backup/export_settings.tsx:27
+msgid "Custom sounds and muezzins will not be exported"
+msgstr "Benutzerdefinierte Töne und Muezzin-Rufe werden nicht exportiert"
+
+#: src/screens/settings_notifications_advanced/custom_upcoming_time_setting.tsx:26
+msgid "Custom upcoming alarm time"
+msgstr "Benutzerdefinierte bevorstehende Alarmzeit"
+
+#: src/screens/settings_display/theme_settings.tsx:40
+msgid "Dark"
+msgstr "Dunkel"
+
+#: src/screens/monthly_view/index.tsx:226
+msgid "Date"
+msgstr "Datum"
+
+#: src/screens/qada_counter/counter_view.tsx:57
+msgid "Decrement"
+msgstr "Reduzieren"
+
+#: src/components/audio_picker.tsx:73
+#: src/components/audio_picker.tsx:108
+#: src/screens/settings_backup/import_settings.tsx:60
+#: src/screens/settings_calculation/calendar_settings.tsx:30
+#: src/screens/settings_display/calendar_lunar_settings.tsx:30
+#: src/screens/settings_display/number_format_settings.tsx:28
+msgid "Default"
+msgstr "Standard"
+
+#: src/components/audio_picker_item.tsx:63
+#: src/screens/favorite_locations/favorite_location_list_item_view.tsx:77
+#: src/screens/settings_adhan/adhan_list_item.tsx:102
+#: src/screens/settings_adhan/adhan_list_item.tsx:209
+#: src/screens/settings_reminders/reminder_item.tsx:125
+#: src/utils/dialogs.ts:9
+msgid "Delete"
+msgstr "Löschen"
+
+#: src/screens/settings_fix_common_problems/index.tsx:57
+msgid "Depending on your device and android version, Sometimes your device may kill the app in the background to save battery. This can prevent alarms/notifications from being delivered."
+msgstr "Je nach Gerät und Android-Version kann es vorkommen, dass Ihr Gerät die App im Hintergrund beendet, um Akku-Laufzeit zu sparen. Dies kann dazu führen, dass Alarme/Benachrichtigungen nicht zugestellt werden."
+
+#: src/screens/settings_adhan/adhan_list_item.tsx:204
+msgid "Deselect as Fajr Adhan"
+msgstr "Als Fajr-Adhan abwählen"
+
+#: src/components/audio_picker.tsx:98
+msgid "Device sounds"
+msgstr "Gerätetöne"
+
+#: src/screens/settings_fix_common_problems/index.tsx:65
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+#: src/screens/qibla_finder/index.tsx:89
+msgid "Disclaimer"
+msgstr "Haftungsausschluss"
+
+#: src/screens/fullscreen_alarm/index.tsx:153
+#: src/tasks/set_alarm.ts:106
+#: src/utils/dialogs.ts:73
+msgid "Dismiss"
+msgstr "Ablehnen"
+
+#: src/screens/settings_calculation/index.tsx:114
+msgid "Diyanet method provided in Al-Azan is an approximation of the official times. Since there's not enough documentation available on how the times are exactly calculated, times may not align with the official website, especially out of Turkey."
+msgstr "Die in Al-Azan angegebene Diyanet-Methode ist ein Näherungswert für die offiziellen Zeiten. Da nicht ausreichend dokumentiert ist, wie die Zeiten genau berechnet werden, stimmen die Zeiten möglicherweise nicht mit denen der offiziellen Website überein, insbesondere außerhalb der Türkei."
+
+#: src/adhan/calculation_methods.ts:104
+msgid "Diyanet İşleri Başkanlığı, Turkey"
+msgstr "Diyanet İşleri Başkanlığı, Türkei"
+
+#: fastlane/update/update.ts:43
+#: website/src/_includes/home.tsx:80
+msgid "Doesn't use any kind of trackers"
+msgstr "Verwendet keine Tracking-Methoden"
+
+#: src/utils/permission.ts:45
+#: src/utils/permission.ts:181
+#: src/utils/permission.ts:220
+msgid "Don't ask again"
+msgstr "Nicht erneut nachfragen"
+
+#: src/utils/ramadan.ts:83
+#: src/utils/ramadan.ts:110
+msgid "Don't show again"
+msgstr "Nicht erneut anzeigen"
+
+#: src/screens/settings_notifications_advanced/dont_turn_on_screen.tsx:12
+msgid "Don't show alarm screen?"
+msgstr "Soll der Alarm nicht angezeigt werden?"
+
+#: src/screens/intro/intro.tsx:101
+msgid "Done"
+msgstr "Erledigt"
+
+#: src/screens/settings_adhan/adhan_list_item.tsx:186
+msgid "Download"
+msgstr "Herunterladen"
+
+#: src/screens/settings_display/number_format_settings.tsx:30
+msgid "Eastern Arabic"
+msgstr "Ostarabisch"
+
+#: src/screens/favorite_locations/favorite_location_list_item_view.tsx:63
+#: src/screens/settings_reminders/reminder_item.tsx:111
+msgid "Edit"
+msgstr "Bearbeiten"
+
+#: src/screens/settings_calculation/calc_params_box.tsx:140
+msgid "Edit Calculation Parameters"
+msgstr "Berechnungsparameter bearbeiten"
+
+#: src/screens/qada_counter/edit_counter_modal.tsx:109
+msgid "Edit Counter"
+msgstr "Zähler bearbeiten"
+
+#: src/screens/favorite_locations/edit_favorite_location_modal.tsx:101
+msgid "Edit Location"
+msgstr "Standort bearbeiten"
+
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:122
+msgid "Edit Reminder"
+msgstr "Erinnerung bearbeiten"
+
+#: src/adhan/calculation_methods.ts:32
+msgid "Egyptian General Survey Authority"
+msgstr "Ägyptische Generalvermessungsbehörde"
+
+#: src/screens/settings_fix_common_problems/index.tsx:65
+msgid "Enabled"
+msgstr "Aktiviert"
+
+#: src/screens/settings_location/location_coordinates.tsx:75
+msgid "Error getting clipboard data"
+msgstr "Fehler beim Abrufen der Zwischenablage"
+
+#: src/screens/settings_calculation/index.tsx:108
+#: src/screens/settings_location/location_search.tsx:92
+msgid "Error in loading countries"
+msgstr "Fehler beim Laden der Länder"
+
+#: src/screens/settings_adhan/adhan_list_item.tsx:85
+msgid "Error while downloading audio"
+msgstr "Fehler beim Herunterladen der Audio-Dateien"
+
+#: src/screens/qibla_finder_compass/index.tsx:83
+#: src/screens/settings_location/gps_button.tsx:34
+msgid "Error while getting coordinates"
+msgstr "Fehler beim Abrufen der Koordinaten"
+
+#: src/screens/settings_backup/import_settings.tsx:78
+msgid "Error: failed to open file"
+msgstr "Fehler: Die Datei kann nicht geöffnet werden"
+
+#: src/screens/settings_display/calendar_secondary_settings.tsx:32
+msgid "Ethiopic"
+msgstr "Äthiopisch"
+
+#: src/screens/settings_backup/export_settings.tsx:25
+msgid "Export app data"
+msgstr "App-Daten exportieren"
+
+#: src/screens/settings_backup/export_settings.tsx:26
+msgid "Export data"
+msgstr "Daten exportieren"
+
+#: src/screens/settings_calculation/calc_params_box.tsx:59
+#: src/screens/settings_calculation/calc_params_box.tsx:154
+msgid "Fajr Angle"
+msgstr "Fajr-Winkel"
+
+#: src/screens/settings_location/gps_button.tsx:48
+msgid "Find My Location"
+msgstr "Meinen Standort finden"
+
+#. screen title
+#: src/navigation/types.ts:100
+#: src/screens/intro/intro.tsx:40
+msgid "Fix Common Problems"
+msgstr "Häufige Probleme beheben"
+
+#: src/adhan/calculation_methods.ts:92
+msgid "France angle 15"
+msgstr "Frankreich Winkel 15"
+
+#: src/adhan/calculation_methods.ts:98
+msgid "France angle 18"
+msgstr "Frankreich Winkel 18"
+
+#: src/components/week_day_selector.tsx:26
+msgid "Friday"
+msgstr "Freitag"
+
+#: src/screens/settings_calculation_advanced/index.tsx:137
+msgid "General (default)"
+msgstr "Allgemein (Standard)"
+
+#: src/screens/qibla_finder_compass/index.tsx:108
+#: src/screens/qibla_finder_compass/index.tsx:170
+#: src/screens/settings_location/gps_button.tsx:52
+msgid "Getting coordinates"
+msgstr "Koordinaten ermitteln"
+
+#: src/screens/intro/intro.tsx:124
+msgid "Got it"
+msgstr "Verstanden"
+
+#: src/screens/settings_display/calendar_secondary_settings.tsx:30
+msgid "Gregorian"
+msgstr "Gregorianisch"
+
+#: src/adhan/calculation_methods.ts:56
+msgid "Gulf region"
+msgstr "Golfregion"
+
+#: src/screens/settings_calculation_advanced/index.tsx:98
+msgid "Hanafi"
+msgstr "Hanafi"
+
+#: src/screens/settings_display/hide_prayer_settings.tsx:52
+#: src/screens/settings_widget/hide_widget_prayer_settings.tsx:85
+msgid "Hidden?"
+msgstr "Versteckt?"
+
+#: src/screens/settings_display/hide_prayer_settings.tsx:48
+#: src/screens/settings_widget/hide_widget_prayer_settings.tsx:81
+msgid "Hide Prayer Times"
+msgstr "Gebetszeiten ausblenden"
+
+#: fastlane/update/update.ts:59
+#: website/src/_includes/home.tsx:94
+msgid "Hide times you don't need"
+msgstr "Ausblenden nicht benötigter Gebetszeiten möglich"
+
+#: src/screens/qibla_finder_compass/accuracy_indicator.tsx:26
+msgid "High"
+msgstr "Hoch"
+
+#: src/screens/settings_calculation_advanced/index.tsx:66
+msgid "High Latitude"
+msgstr "Hoher Breitengrad"
+
+#: src/screens/settings_display/highlight_current_setting.tsx:23
+msgid "Highlight current prayer"
+msgstr "Aktuelles Gebet hervorheben"
+
+#: src/screens/settings_about/index.tsx:36
+#: website/src/_data/navigation.ts:2
+msgid "Home"
+msgstr "Startseite"
+
+#: fastlane/update/update.ts:63
+#: website/src/_includes/home.tsx:96
+msgid "Homescreen and notification Widgets"
+msgstr "Startbildschirm- und Benachrichtigungs-Widgets"
+
+#: website/src/_includes/privacy-policy.tsx:43
+msgid "However, When using online services, such as Qibla map, app may transmit minimum necessary data that may or may not uniquely identify you. Please keep this in mind while using the app."
+msgstr "Bei der Nutzung von Online-Diensten, wie z. B. der Qibla-Karte, werden dafür notwendige Daten übertragen, die Sie möglicherweise eindeutig identifizieren. Bitte bedenken Sie dies bei der Nutzung der App."
+
+#: src/screens/qibla_finder/index.tsx:106
+msgid "I Understand"
+msgstr "Ich verstehe"
+
+#: src/constants/notification.ts:49
+msgid "IMPORTANT_CHANNEL_ID"
+msgstr "Wichtig"
+
+#: src/screens/settings_notifications_advanced/notify_next_adhan_setting.tsx:22
+msgid "If enabled, when a notification is shown, it will contain info for the next prayer time"
+msgstr "Wenn diese Option aktiviert ist, enthält die Benachrichtigung Informationen über die nächste Gebetszeit"
+
+#: website/src/_includes/privacy-policy.tsx:49
+msgid "If you have activated “Backup & Reset” in your phone settings (Settings / Backup & Reset / Back up my data), you should be aware that Android itself (not Al-Azan) will periodically save a copy of your phone’s data in Google’s servers. This allows Android to recover your data in case your device gets damaged, or you purchase a new device. The developers of Al-Azan do not have access to this data."
+msgstr "Wenn Sie in den Einstellungen Ihres Telefons \"Sichern & Zurücksetzen\" aktiviert haben (Einstellungen / Sichern & Zurücksetzen / Meine Daten sichern), sollten Sie wissen, dass Android selbst (nicht die App Al-Azan) regelmäßig eine Kopie der Daten Ihres Telefons auf den Servern von Google speichert. So kann Android Ihre Daten wiederherstellen, falls Ihr Gerät beschädigt wird oder Sie ein neues Gerät kaufen. Die Entwickler von Al-Azan haben keinen Zugriff auf diese Daten."
+
+#: src/screens/settings_fix_common_problems/index.tsx:114
+msgid "If you still had problem with app stopping after some time, please visit dontkillmyapp.com for more solutions."
+msgstr "Wenn Sie immer noch das Problem haben, dass die App nach einiger Zeit stoppt, besuchen Sie bitte dontkillmyapp.com für weitere Lösungen."
+
+#: src/screens/settings_fix_common_problems/index.tsx:60
+msgid "If you want to make sure the app can work reliably, You have to disable power optimization for this app. You can open related settings using the button below."
+msgstr "Wenn Sie sicherstellen möchten, dass die App zuverlässig funktioniert, müssen Sie die Energieoptimierung für diese App deaktivieren. Sie können die entsprechenden Einstellungen über die Schaltfläche unten öffnen."
+
+#: src/screens/settings_fix_common_problems/adaptive_charging_toggle.tsx:19
+msgid "If your device has adaptive charging, like Google Pixel, and you don't want adhan or reminders to be recognized as an alarm, you can enable this option."
+msgstr "Aktivieren Sie diese Option, wenn Ihr Gerät, beispielsweise das Google Pixel, über adaptives Laden verfügt und Sie nicht möchten, dass der Adhan oder Erinnerungen als Alarm erkannt werden."
+
+#: src/screens/settings_backup/import_settings.tsx:87
+msgid "Import"
+msgstr "Importieren"
+
+#: src/screens/settings_backup/index.tsx:12
+msgid "Import app data"
+msgstr "App-Daten importieren"
+
+#: src/screens/settings_backup/import_settings.tsx:73
+msgid "Import successful"
+msgstr "Import erfolgreich"
+
+#: fastlane/update/update.ts:53
+#: website/src/_includes/home.tsx:88
+msgid "In addition to five daily prayers, it has settings for Sunrise, Sunset, Midnight and Night Prayer (Tahajjud)"
+msgstr "Neben den fünf Gebeten gibt es Einstellungen für den Sonnenaufgang und -untergang, für die Mitternacht und das Abendgebet (Tahajjud)"
+
+#: src/screens/qada_counter/counter_view.tsx:111
+msgid "Increment"
+msgstr "Erhöhen"
+
+#: src/screens/qibla_finder/index.tsx:32
+msgid "Info"
+msgstr "Info"
+
+#: src/screens/qibla_finder/index.tsx:49
+msgid "Internet connection"
+msgstr "Internetverbindung"
+
+#: src/screens/qibla_finder/index.tsx:50
+msgid "Internet connection is necessary for qibla map to work. Please enable your wifi or mobile data and try again."
+msgstr "Damit die Qibla-Karte funktioniert, ist eine Internetverbindung erforderlich. Bitte aktivieren Sie Ihr WLAN oder Ihre mobilen Daten und versuchen Sie es erneut."
+
+#: src/adhan/calculation_methods.ts:116
+#: src/adhan/calculation_methods.ts:123
+msgid "Iran"
+msgstr "Iran"
+
+#: fastlane/update/update.ts:69
+#: website/src/_includes/home.tsx:100
+msgid "Is localized in English, Persian, Arabic, Turkish, Indonesian, French, Urdu, Hindi, German, Bosnian, Vietnamese, Bangla"
+msgstr "Ist lokalisiert in Englisch, Persisch, Arabisch, Türkisch, Indonesisch, Französisch, Urdu, Hindi, Deutsch, Bosnisch, Vietnamesisch, Bengalisch"
+
+#: src/screens/settings_calculation/calc_params_box.tsx:72
+#: src/screens/settings_calculation/calc_params_box.tsx:161
+msgid "Isha Angle"
+msgstr "Isha-Winkel"
+
+#: src/screens/settings_calculation/calc_params_box.tsx:85
+#: src/screens/settings_calculation/calc_params_box.tsx:168
+msgid "Isha Interval"
+msgstr "Isha-Intervall"
+
+#: src/screens/settings_calculation/calendar_settings.tsx:31
+msgid "Islamic"
+msgstr "Islamisch"
+
+#: src/screens/settings_calculation/calendar_settings.tsx:39
+msgid "Islamic (Saudi Arabia sighting)"
+msgstr "Islamisch (Sichtung in Saudi-Arabien)"
+
+#: src/screens/settings_calculation/calendar_settings.tsx:33
+msgid "Islamic (Umm al-Qura)"
+msgstr "Islamisch (Umm al-Qura)"
+
+#: src/screens/settings_calculation/calendar_settings.tsx:37
+msgid "Islamic (civil)"
+msgstr "Islamisch (zivil)"
+
+#: src/screens/settings_calculation/calendar_settings.tsx:36
+msgid "Islamic (tabular)"
+msgstr "Islamisch (tabellarisch)"
+
+#: src/adhan/calculation_methods.ts:50
+msgid "Islamic Society of North America (ISNA)"
+msgstr "Islamische Gesellschaft Nordamerikas (ISNA)"
+
+#: src/utils/dialogs.ts:63
+msgid "It seems that you have imported a backup, don't forget to disable battery optimizations for this app"
+msgstr "Es scheint, dass Sie eine Sicherung importiert haben. Vergessen Sie nicht, die Akku-Optimierung für diese App zu deaktivieren"
+
+#: src/utils/date.ts:511
+msgid "Just now"
+msgstr "jetzt gerade"
+
+#: src/adhan/calculation_methods.ts:129
+msgid "Kementrian Agama Republik Indonesia (KEMENAG)"
+msgstr "Kementrian Agama Republik Indonesien (KEMENAG)"
+
+#: src/adhan/calculation_methods.ts:149
+msgid "Kementrian Hal Ehwal Ugama (Brunei Darussalam)"
+msgstr "Kementrian Hal Ehwal Ugama (Brunei Darussalam)"
+
+#: src/adhan/calculation_methods.ts:68
+msgid "Kuwait"
+msgstr "Kuwait"
+
+#: src/screens/favorite_locations/edit_favorite_location_modal.tsx:113
+#: src/screens/qada_counter/edit_counter_modal.tsx:127
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:133
+msgid "Label"
+msgstr "Bezeichnung"
+
+#: src/screens/settings_display/language_settings.tsx:109
+msgid "Language"
+msgstr "Sprache"
+
+#: src/screens/settings_location/location_coordinates.tsx:83
+#: src/screens/settings_location/location_coordinates.tsx:89
+msgid "Latitude"
+msgstr "Breitengrad"
+
+#: src/screens/settings_location/location_coordinates.tsx:96
+msgid "Latitude is invalid"
+msgstr "Der Breitengrad ist ungültig"
+
+#: src/screens/settings_about/index.tsx:42
+msgid "License"
+msgstr "Lizenz"
+
+#: src/screens/settings_display/theme_settings.tsx:37
+msgid "Light"
+msgstr "Hell"
+
+#: fastlane/update/update.ts:57
+msgid "Light and Dark theme"
+msgstr "Heller und dunkler Farbmodus"
+
+#: website/src/_includes/home.tsx:93
+msgid "Light/Dark theme"
+msgstr "Heller und dunkler Farbmodus"
+
+#: src/screens/favorite_locations/index.tsx:113
+msgid "List is empty"
+msgstr "Liste ist leer"
+
+#: src/components/AutocompleteInput.tsx:204
+msgid "Loading"
+msgstr "Laden"
+
+#: src/screens/intro/intro.tsx:28
+#: src/screens/qibla_finder_compass/index.tsx:155
+#: src/screens/settings_widget/city_name_pos_settings.tsx:17
+#: src/utils/dialogs.ts:36
+msgid "Location"
+msgstr "Standort"
+
+#: src/utils/dialogs.ts:45
+msgid "Location settings"
+msgstr "Standort-Einstellungen"
+
+#: src/screens/settings_location/location_coordinates.tsx:100
+#: src/screens/settings_location/location_coordinates.tsx:106
+msgid "Longitude"
+msgstr "Längengrad"
+
+#: src/screens/settings_location/location_coordinates.tsx:113
+msgid "Longitude is invalid"
+msgstr "Der Längengrad ist ungültig"
+
+#: src/screens/qibla_finder_compass/accuracy_indicator.tsx:18
+msgid "Low"
+msgstr "Niedrig"
+
+#: src/screens/settings_widget/city_name_pos_settings.tsx:27
+msgid "Lunar Calendar"
+msgstr "Mondkalender"
+
+#: src/screens/settings_display/calendar_lunar_settings.tsx:21
+msgid "Lunar Calendar Language"
+msgstr "Sprache des Mondkalenders"
+
+#: src/screens/settings_calculation/calc_params_box.tsx:98
+#: src/screens/settings_calculation/calc_params_box.tsx:175
+msgid "Maghrib Angle"
+msgstr "Maghrib-Winkel"
+
+#: src/screens/settings_reminders/reminder_item.tsx:131
+msgid "Make a Copy"
+msgstr "Eine Kopie erstellen"
+
+#: fastlane/update/update.ts:55
+#: website/src/_includes/home.tsx:92
+msgid "Many options for Adhan (اذان) calculation"
+msgstr ""
+"Mehrere Methoden für die Berechnung des Adhan (اذان)\n"
+""
+
+#: src/screens/qibla_finder_compass/accuracy_indicator.tsx:22
+msgid "Medium"
+msgstr "Mittel"
+
+#: src/screens/settings_calculation_advanced/index.tsx:74
+msgid "Middle of the Night"
+msgstr "Mitten in der Nacht"
+
+#: src/screens/settings_calculation_advanced/index.tsx:49
+msgid "Midnight Method"
+msgstr "Mitternachtsmethode"
+
+#: src/adhan/calculation_methods.ts:135
+msgid "Ministry of Religious Affairs and Wakfs, Algeria"
+msgstr "Ministerium für religiöse Angelegenheiten und Wakfs, Algerien"
+
+#: src/adhan/calculation_methods.ts:155
+msgid "Ministry of Religious Affairs of Tunisia"
+msgstr "Ministerium für religiöse Angelegenheiten von Tunesien"
+
+#: src/screens/qibla_finder/index.tsx:58
+msgid "Mobile Data"
+msgstr "Mobile Daten"
+
+#: src/screens/settings_calculation/index.tsx:35
+msgid "Modified"
+msgstr "Geändert"
+
+#: src/components/week_day_selector.tsx:14
+msgid "Monday"
+msgstr "Montag"
+
+#: src/adhan/calculation_methods.ts:20
+msgid "Moonsighting Committee"
+msgstr "Ausschuss für Mondsichtung"
+
+#: src/adhan/calculation_methods.ts:26
+msgid "Muslim World League"
+msgstr "Islamische Weltliga"
+
+#: src/components/new_audio_dialog.tsx:43
+#: src/components/new_audio_dialog.tsx:46
+#: src/screens/settings_adhan/index.tsx:225
+#: src/screens/settings_adhan/index.tsx:228
+msgid "Name"
+msgstr "Name"
+
+#: src/screens/settings_calculation_advanced/index.tsx:43
+msgid "Nearest"
+msgstr "Nächstgelegen"
+
+#: src/screens/qada_counter/edit_counter_modal.tsx:109
+msgid "New Counter"
+msgstr "Neuer Zähler"
+
+#: src/screens/favorite_locations/edit_favorite_location_modal.tsx:101
+msgid "New Location"
+msgstr "Neuer Standort"
+
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:122
+msgid "New Reminder"
+msgstr "Neue Erinnerung"
+
+#: src/screens/intro/intro.tsx:100
+#: src/screens/settings_dev/index.tsx:39
+#: src/tasks/set_next_adhan.ts:85
+#: src/tasks/set_next_adhan.ts:127
+msgid "Next"
+msgstr "Weiter"
+
+#: src/screens/home/index.tsx:222
+msgid "Next Day"
+msgstr "Nächster Tag"
+
+#: src/screens/monthly_view/index.tsx:205
+msgid "Next Month"
+msgstr "Nächster Monat"
+
+#: src/screens/settings_adhan/adhan_list_item.tsx:108
+#: src/utils/dialogs.ts:15
+msgid "No"
+msgstr "Nein"
+
+#: src/components/AutocompleteInput.tsx:208
+msgid "No Data"
+msgstr "Keine Daten"
+
+#: src/components/audio_picker.tsx:424
+#: src/components/AutocompleteInput.tsx:212
+msgid "No Results"
+msgstr "Keine Ergebnisse"
+
+#: src/screens/settings_calculation_advanced/index.tsx:44
+#: src/screens/settings_widget/city_name_pos_settings.tsx:26
+msgid "None"
+msgstr "Keine"
+
+#: src/screens/settings_calculation_advanced/index.tsx:72
+msgid "None (Automatic)"
+msgstr "Keine (automatisch)"
+
+#: src/utils/permission.ts:189
+msgid "Not now"
+msgstr "Nicht jetzt"
+
+#: src/screens/qibla_finder/index.tsx:92
+msgid "Note that due to software and hardware errors, Qibla direction shown by this app, particularly in compass mode, can be wrong."
+msgstr "Beachten Sie, dass aufgrund von Software- und Hardware-Fehlern die von dieser App angezeigte Qibla-Richtung, insbesondere im Kompassmodus, falsch sein kann."
+
+#: src/components/audio_picker.tsx:73
+#: src/components/audio_picker.tsx:108
+#: src/screens/settings_backup/import_settings.tsx:60
+#: src/screens/settings_notifications/notification_setting.tsx:178
+#: src/screens/settings_notifications/notification_setting.tsx:278
+msgid "Notification"
+msgstr "Benachrichtigung"
+
+#: src/screens/intro/intro.tsx:36
+msgid "Notification & Sound"
+msgstr "Benachrichtigung & Ton"
+
+#: src/utils/permission.ts:41
+msgid "Notifications Permission"
+msgstr "Benachrichtigungserlaubnis"
+
+#: src/screens/settings_display/number_format_settings.tsx:19
+msgid "Numbering system"
+msgstr "Nummerierungssystem"
+
+#: src/screens/settings_notifications/vibration_setting.tsx:27
+msgid "Off"
+msgstr "Aus"
+
+#: src/screens/qibla_finder/index.tsx:36
+#: src/screens/qibla_finder/index.tsx:53
+#: src/utils/dialogs.ts:40
+#: src/utils/permission.ts:53
+#: src/utils/permission.ts:228
+msgid "Okay"
+msgstr "OK"
+
+#: src/utils/permission.ts:178
+msgid "On Android 12 and newer, the app also needs alarms permission to work properly, so you must allow this as well."
+msgstr "Ab Android 12 benötigt die App auch die Erlaubnis für Alarme, um ordnungsgemäß zu funktionieren, also müssen Sie diese auch erlauben."
+
+#: src/screens/settings_notifications/vibration_setting.tsx:28
+#: src/screens/settings_reminders/reminder_item.tsx:38
+msgid "Once"
+msgstr "Einmal"
+
+#: src/screens/settings_calculation_advanced/index.tsx:78
+msgid "One-Seventh of the Night"
+msgstr "Ein Siebtel der Nacht"
+
+#. shown in add/edit reminder dialog
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:260
+msgid "Only once?"
+msgstr "Nur einmal?"
+
+#: src/screens/settings_widget/hide_widget_prayer_settings.tsx:64
+msgid "Only six items can be shown at the same time"
+msgstr "Es können nur sechs Elemente gleichzeitig angezeigt werden"
+
+#: src/screens/settings_fix_common_problems/index.tsx:73
+msgid "Open Battery Optimization Settings"
+msgstr "Einstellungen für die Akku-Optimierung öffnen"
+
+#: src/screens/settings_fix_common_problems/index.tsx:104
+msgid "Open Power Manager Settings"
+msgstr "Einstellungen für die Energieverwaltung öffnen"
+
+#: fastlane/update/update.ts:71
+#: website/src/_includes/home.tsx:105
+msgid "Open source repository"
+msgstr "Open-Source Repository"
+
+#: fastlane/update/update.ts:45
+#: website/src/_includes/home.tsx:81
+msgid "Open-source"
+msgstr "Open-Source"
+
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:257
+msgid "Options"
+msgstr "Optionen"
+
+#: src/screens/intro/slides/welcome.tsx:16
+msgid "Or if you have a backup, you can import it"
+msgstr "Wenn Sie eine Sicherungskopie haben, können Sie diese auch importieren"
+
+#: src/components/orientation_lock.tsx:55
+msgid "Orientation Lock: Landscape"
+msgstr "Ausrichtungssperre: Querformat"
+
+#: src/components/orientation_lock.tsx:50
+msgid "Orientation Lock: Portrait"
+msgstr "Ausrichtungssperre: Hochformat"
+
+#: src/components/orientation_lock.tsx:61
+msgid "Orientation: Unlocked"
+msgstr "Ausrichtung: Entriegelt"
+
+#: src/screens/qibla_finder/index.tsx:93
+msgid "Other magnetic devices may interfere with your phone's compass and your compass may need calibration."
+msgstr "Andere magnetische Geräte können den Kompass Ihres Smartphones stören. Ihr Kompass muss in dem Fall möglicherweise neu kalibriert werden."
+
+#: src/constants/notification.ts:29
+msgid "PRE_ADHAN_CHANNEL_NAME"
+msgstr "Bevorstehender Adhan"
+
+#: src/constants/notification.ts:45
+msgid "PRE_REMINDER_CHANNEL_NAME"
+msgstr "Kommende Erinnerung"
+
+#: src/adhan/calculation_methods.ts:38
+msgid "Pakistan"
+msgstr "Pakistan"
+
+#: src/screens/settings_location/location_coordinates.tsx:143
+msgid "Paste"
+msgstr "Einfügen"
+
+#: src/screens/settings_display/number_format_settings.tsx:31
+msgid "Persian"
+msgstr "Persisch"
+
+#: src/utils/permission.ts:216
+msgid "Phone State Permission"
+msgstr "Erlaubnis für den Telefonstatus"
+
+#: src/components/audio_picker.tsx:380
+#: src/screens/settings_adhan/adhan_list_item.tsx:223
+msgid "Play"
+msgstr "Spielen"
+
+#: src/utils/dialogs.ts:37
+msgid "Please enable location service"
+msgstr "Bitte aktivieren Sie den Standortdienst"
+
+#: src/screens/settings_fix_common_problems/adaptive_charging_toggle.tsx:22
+msgid "Please note that enabling this option may cause adhan and reminders to fire with a delay or not at all in some cases. Enable this with caution."
+msgstr "Bitte beachten Sie, dass die Aktivierung dieser Option dazu führen kann, dass Adhan und Erinnerungen in einigen Fällen verzögert oder gar nicht ausgelöst werden. Aktivieren Sie diese Option mit Bedacht."
+
+#: src/screens/settings_calculation_advanced/index.tsx:102
+msgid "Polar Resolution"
+msgstr "Polarauflösung"
+
+#: src/screens/settings_fix_common_problems/index.tsx:78
+msgid "Power Manager"
+msgstr "Energieverwaltung"
+
+#: website/src/_includes/home.tsx:38
+msgid "Prayer Times"
+msgstr "Gebetszeiten"
+
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:220
+msgid "Prayer list"
+msgstr "Gebetsliste"
+
+#: src/components/audio_picker.tsx:366
+#: src/screens/settings_location/location_search.tsx:89
+#: src/screens/settings_location/location_search.tsx:108
+msgid "Press to search"
+msgstr "Zum Suchen drücken"
+
+#: src/screens/settings_calculation/index.tsx:107
+msgid "Press to select a method"
+msgstr "Zur Auswahl einer Methode drücken"
+
+#: src/screens/home/index.tsx:190
+msgid "Prev Day"
+msgstr "Voriger Tag"
+
+#: src/screens/monthly_view/index.tsx:173
+msgid "Prev Month"
+msgstr "Voriger Monat"
+
+#: website/src/_data/navigation.ts:5
+#: website/src/_includes/privacy-policy.tsx:19
+#: website/src/_includes/privacy-policy.tsx:37
+msgid "Privacy Policy"
+msgstr "Datenschutzbestimmungen"
+
+#. Max. 80 characters
+#: fastlane/update/update.ts:16
+msgid "Privacy focused open-source muslim Adhan (islamic prayer times) and qibla app"
+msgstr "Datenschutzfreundliche Open-Source App für den Adhan (Gebetszeit) und die Qibla"
+
+#: fastlane/update/update.ts:67
+#: website/src/_includes/home.tsx:98
+msgid "Qada counter"
+msgstr "Qada-Zähler"
+
+#: src/adhan/calculation_methods.ts:74
+msgid "Qatar"
+msgstr "Katar"
+
+#: src/screens/qibla_finder_compass/index.tsx:146
+#: website/src/_includes/home.tsx:38
+msgid "Qibla"
+msgstr "Qibla"
+
+#: fastlane/update/update.ts:65
+#: website/src/_includes/home.tsx:97
+msgid "Qibla finder"
+msgstr "Ermittlung der Qibla"
+
+#: src/screens/qibla_finder/index.tsx:25
+msgid "Qibla finder needs location service. If not enabled, location from app settings will be used."
+msgstr "Der Qibla-Finder benötigt einen Standortdienst. Falls nicht aktiviert, wird der Standort aus den App-Einstellungen verwendet."
+
+#: src/screens/qibla_finder/index.tsx:33
+msgid "Qibla map is currently unavailable in F-Droid builds. It may become available in future updates."
+msgstr "Die Qibla-Karte ist in F-Droid-Builds derzeit nicht verfügbar. Sie wird möglicherweise in zukünftigen Updates verfügbar sein."
+
+#: src/constants/notification.ts:41
+msgid "REMINDER_CHANNEL_NAME"
+msgstr "Erinnerung"
+
+#: src/utils/ramadan.ts:61
+msgid "Ramadan is ending,"
+msgstr "Der Ramadan geht zu Ende,"
+
+#: src/utils/ramadan.ts:57
+msgid "Ramadan is near,"
+msgstr "Der Ramadan ist nah,"
+
+#: src/tasks/update_widgets.ts:23
+msgid "Remaining till"
+msgstr "Verbleibend bis"
+
+#: src/utils/ramadan.ts:78
+#: src/utils/ramadan.ts:104
+msgid "Remind me next year"
+msgstr "Erinnern Sie mich nächstes Jahr daran"
+
+#: src/screens/fullscreen_alarm/index.tsx:68
+#: src/tasks/set_reminder.ts:109
+#: src/tasks/set_reminder.ts:142
+#: src/utils/dialogs.ts:62
+msgid "Reminder"
+msgstr "Erinnerung"
+
+#: src/components/audio_picker.tsx:113
+msgid "Repeat"
+msgstr "Wiederholen"
+
+#: src/screens/intro/intro.tsx:120
+#: src/screens/monthly_view/index.tsx:242
+msgid "Required settings are incomplete. For app to show prayer times, You have to configure it from settings later."
+msgstr "Die erforderlichen Einstellungen sind unvollständig. Damit die App die Gebetszeiten anzeigen kann, müssen Sie diese später in den Einstellungen konfigurieren."
+
+#: src/screens/settings_calculation_advanced/index.tsx:36
+msgid "Rounding Method"
+msgstr "Rundungsmethode"
+
+#: src/screens/settings_fix_common_problems/index.tsx:94
+msgid ""
+"Samsung devices have their own custom Power Manager called \"Device Care\".\n"
+"After pressing the button below, You will be navigated to the Battery menu of Device Care.\n"
+"In the Battery menu tap \"App power management\", and then tap \"Apps that won't be put to sleep\",\n"
+"and add this app to the list."
+msgstr ""
+"Samsung-Geräte verfügen über eine eigene Energieverwaltung namens Device Care.\n"
+"Über die untere Schaltfläche gelangen Sie in das Menü \"Akku\" von Device Care. Tippen Sie in dem Menü zunächst auf \"App-Energieverwaltung\", dann auf \"Apps, die nicht in den Ruhezustand versetzt werden sollen\" und fügen Sie anschließend diese App zu der Liste hinzu."
+
+#: src/components/week_day_selector.tsx:29
+msgid "Saturday"
+msgstr "Samstag"
+
+#: src/adhan/calculation_methods.ts:44
+msgid "Saudi Arabia"
+msgstr "Saudi-Arabien"
+
+#: src/components/audio_picker.tsx:402
+#: src/components/AutocompleteInput.tsx:178
+msgid "Search"
+msgstr "Suchen"
+
+#: src/screens/settings_display/calendar_secondary_settings.tsx:21
+#: src/screens/settings_widget/city_name_pos_settings.tsx:28
+msgid "Secondary Calendar"
+msgstr "Sekundärer Kalender"
+
+#: src/screens/home/index.tsx:244
+msgid "See favorite locations"
+msgstr "Lieblingsorte anzeigen"
+
+#: src/screens/settings_adhan/adhan_list_item.tsx:205
+msgid "Select as Fajr Adhan"
+msgstr "Als Fajr-Adhan auswählen"
+
+#: fastlane/update/update.ts:51
+#: website/src/_includes/home.tsx:86
+msgid "Select different Adhan audio for Fajr namaz"
+msgstr "Unterstützt unterschiedliche Adhan-Stimmen für das Fajr-Gebet"
+
+#: src/screens/favorite_locations/favorite_location_list_item_view.tsx:55
+msgid "Selected"
+msgstr "Ausgewählt"
+
+#: src/screens/settings_adhan/adhan_list_item.tsx:154
+msgid "Selected as adhan"
+msgstr "Ausgewählt als Adhan"
+
+#: src/screens/settings_adhan/adhan_list_item.tsx:163
+msgid "Selected as fajr adhan"
+msgstr "Ausgewählt als Fajr-Adhan"
+
+#: src/components/new_audio_dialog.tsx:51
+#: src/screens/settings_adhan/index.tsx:234
+msgid "Selecting a name is required"
+msgstr "Die Auswahl eines Namens ist erforderlich"
+
+#: fastlane/update/update.ts:49
+#: website/src/_includes/home.tsx:85
+msgid "Set custom Adhan audio"
+msgstr "Benutzerdefinierte Adhan-Stimmen auswählbar"
+
+#: fastlane/update/update.ts:61
+#: website/src/_includes/home.tsx:95
+msgid "Set reminders before or after a prayer time"
+msgstr "Erstellung von Erinnerungen vor und nach den Gebetszeiten"
+
+#: src/screens/settings_calculation_advanced/index.tsx:125
+msgid "Shafaq"
+msgstr "Shafaq"
+
+#: src/screens/settings_calculation_advanced/index.tsx:127
+msgid ""
+"Shafaq is used by the MoonsightingCommittee method to \n"
+"determine what type of twilight to use in order to\n"
+"determine the time for Isha"
+msgstr ""
+"Shafaq wird von der Methode des Ausschusses für Mondsichtung verwendet um \n"
+"die Art der Dämmerung zu bestimmen, woraus die\n"
+"die Zeit für Isha abgeleitet wird"
+
+#: src/screens/settings_calculation_advanced/index.tsx:95
+msgid "Shafi, Maliki, Hanbali (Default)"
+msgstr "Shafi, Maliki, Hanbali (Standard)"
+
+#: src/adhan/calculation_methods.ts:116
+msgid "Shia Ithna Ashari, Leva Institute, Qum"
+msgstr "Shia Ithna Ashari, Leva-Institut, Qom"
+
+#: src/adhan/calculation_methods.ts:123
+msgid "Shia, Institute of Geophysics, University of Tehran"
+msgstr "Shia, Institut für Geophysik, Universität von Teheran"
+
+#: src/screens/settings_display/highlight_current_setting.tsx:27
+msgid "Should app highlight current prayer instead of next prayer?"
+msgstr "Soll die App das aktuelle Gebet anstelle des nächsten Gebets hervorheben?"
+
+#: src/screens/settings_notifications/bypass_dnd_setting.tsx:30
+msgid "Should app still play adhan when \"Do Not Disturb\" is active?"
+msgstr "Soll die App weiterhin den Adhan abspielen, wenn \"Nicht stören\" aktiviert ist?"
+
+#: src/screens/settings_notifications_advanced/volume_button_setting.tsx:30
+msgid "Should app stop playing adhan when the volume button is pressed?"
+msgstr "Soll die App das Abspielen des Adhan beenden, wenn die Lautstärketaste gedrückt wird?"
+
+#: src/screens/settings_notifications/vibration_setting.tsx:21
+msgid "Should phone vibrate when adhan or reminder starts playing?"
+msgstr "Soll das Telefon vibrieren, wenn der Adhan oder eine Erinnerung abgespielt wird?"
+
+#: src/screens/settings_adhan/adhan_list_item.tsx:195
+msgid "Show Adhan Options"
+msgstr "Adhan-Optionen anzeigen"
+
+#: src/screens/home/index.tsx:214
+msgid "Show Today"
+msgstr "Heute anzeigen"
+
+#: src/screens/settings_widget/index.tsx:65
+#: src/screens/settings_widget/index.tsx:80
+msgid "Show countdown?"
+msgstr "Countdown anzeigen?"
+
+#: src/screens/monthly_view/index.tsx:197
+msgid "Show current"
+msgstr "Heute anzeigen"
+
+#: src/utils/dialogs.ts:66
+msgid "Show me"
+msgstr "Zeigen"
+
+#: src/screens/settings_notifications_advanced/notify_next_adhan_setting.tsx:14
+msgid "Show next in notification?"
+msgstr "Als nächstes in der Benachrichtigung anzeigen?"
+
+#: src/screens/settings_widget/index.tsx:43
+msgid "Show notification widget?"
+msgstr "Benachrichtigungs-Widget anzeigen?"
+
+#: src/utils/permission.ts:194
+msgid "Show settings"
+msgstr "Einstellungen anzeigen"
+
+#: src/screens/settings_notifications/dont_notify_upcoming_setting.tsx:21
+msgid "Show upcoming alarm notification?"
+msgstr "Benachrichtigung über den bevorstehenden Alarm anzeigen?"
+
+#: src/components/audio_picker.tsx:119
+msgid "Silent"
+msgstr "Stumm"
+
+#: fastlane/update/update.ts:74
+#: website/src/_includes/home.tsx:110
+msgid "Since we don't use any kind of tracker or crash analytics, please report any problem or suggestion you have on our github repo"
+msgstr "Da in der App keine Tracker und Analysewerkzeuge eingebaut sind, melden Sie Fehler oder Vorschläge bitte an das folgende GitHub-Repository"
+
+#: src/adhan/calculation_methods.ts:80
+msgid "Singapore"
+msgstr "Singapur"
+
+#: src/screens/intro/intro.tsx:102
+msgid "Skip"
+msgstr "Überspringen"
+
+#: website/src/_includes/privacy-policy.tsx:54
+msgid "Software License"
+msgstr "Software-Lizenz"
+
+#: src/screens/settings_display/calendar_secondary_settings.tsx:31
+msgid "Solar Hijri"
+msgstr "Iranischer Kalender (Hijri)"
+
+#: src/screens/settings_fix_common_problems/index.tsx:82
+msgid ""
+"Some devices need extra settings inside their Power Manager \n"
+"to prevent the app from getting killed in the background.\n"
+"In that case disable any power saving option for the app."
+msgstr "Um zu verhindern, dass die Anwendung im Hintergrund beendet wird, benötigen einige Geräte zusätzliche Einstellungen in der Energieverwaltung. Deaktivieren Sie in diesem Fall alle Energie-Einsparoptionen für die App."
+
+#: src/screens/settings_notifications/notification_setting.tsx:242
+#: src/screens/settings_notifications/notification_setting.tsx:282
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:244
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:246
+msgid "Sound"
+msgstr "Ton"
+
+#: src/adhan/calculation_methods.ts:110
+msgid "Spiritual Administration of Muslims of Russia"
+msgstr "Geistliche Verwaltung der Muslime Russlands"
+
+#: src/screens/settings_fix_common_problems/index.tsx:63
+msgid "Status"
+msgstr "Status"
+
+#: src/components/audio_picker.tsx:378
+#: src/screens/settings_adhan/adhan_list_item.tsx:221
+msgid "Stop"
+msgstr "Stopp"
+
+#: src/components/week_day_selector.tsx:11
+msgid "Sunday"
+msgstr "Sonntag"
+
+#: src/screens/settings_calculation_advanced/index.tsx:56
+msgid "Sunset to Fajr (Default)"
+msgstr "Sonnenuntergang bis Fajr (Standard)"
+
+#: src/screens/settings_calculation_advanced/index.tsx:60
+msgid "Sunset to Sunrise"
+msgstr "Sonnenuntergang bis Sonnenaufgang"
+
+#: src/screens/settings_display/theme_settings.tsx:44
+msgid "System Default"
+msgstr "Systemvoreinstellung"
+
+#: src/screens/settings_notifications/index.tsx:70
+msgid "Tahajjud time mentioned in the app is the last third of the night"
+msgstr "Die in der App genannte Tahajjud-Zeit ist das letzte Drittel der Nacht"
+
+#: src/screens/settings_display/calendar_secondary_settings.tsx:33
+msgid "Thai Solar"
+msgstr "Thailändischer Kalender (Suriyakati)"
+
+#: src/screens/intro/slides/welcome.tsx:10
+msgid "Thanks for choosing this app! There are things you need to do before you can start using this app."
+msgstr "Danke, dass Sie sich für diese App entschieden haben! Es gibt mehrere Dinge, die Sie einstellen müssen, bevor Sie diese App verwenden können."
+
+#: src/adhan/calculation_methods.ts:62
+msgid "The Gulf Region (Dubai)"
+msgstr "Die Golfregion (Dubai)"
+
+#: src/screens/settings_calculation/calendar_settings.tsx:45
+msgid "The app's lunar calendar is pre-calculated and may not be accurate because it isn't based on moon sightings. This is especially important to note for the start and end of Ramadan."
+msgstr "Der Mondkalender der App ist vorberechnet und möglicherweise nicht genau, da er nicht auf Mondsichtungen basiert. Dies ist vor allem für den Beginn und das Ende des Ramadan wichtig zu beachten."
+
+#: website/src/_includes/privacy-policy.tsx:71
+msgid "The text found in this website and in the app may not be accurate in other languages, so in any case, only English version should be considered."
+msgstr "Der Text auf dieser Website und in der App ist in anderen Sprachen möglicherweise nicht korrekt, daher sollte in jedem Fall nur die englische Version berücksichtigt werden."
+
+#: src/screens/settings_display/calendar_secondary_settings.tsx:23
+msgid "The type of calendar that is shown on top of home screen and beside lunar calendar in widgets"
+msgstr "Die Art des Kalenders, der oben auf dem Startbildschirm und neben dem Mondkalender in Widgets angezeigt wird"
+
+#: src/screens/settings_calculation/calendar_settings.tsx:23
+msgid "The type of lunar calendar shown in main screen and widgets"
+msgstr "Der Typ des Mondkalenders, der im Hauptbildschirm und in den Widgets angezeigt wird"
+
+#: src/screens/settings_display/theme_settings.tsx:28
+#: src/screens/settings_display/theme_settings.tsx:33
+msgid "Theme Color"
+msgstr "Farbschema"
+
+#: src/components/week_day_selector.tsx:23
+msgid "Thursday"
+msgstr "Donnerstag"
+
+#: src/screens/settings_display/hide_prayer_settings.tsx:51
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:143
+#: src/screens/settings_widget/hide_widget_prayer_settings.tsx:84
+msgid "Time"
+msgstr "Zeit"
+
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:200
+msgid "Time condition"
+msgstr "Zeitbedingung"
+
+#: src/screens/settings_display/time_format_settings.tsx:11
+msgid "Time format"
+msgstr "Zeitformat"
+
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:148
+msgid "Time list"
+msgstr "Zeitliste"
+
+#: src/screens/settings_location/index.tsx:19
+msgid "To calculate Adhan, We need your location. You can use the \"Find My Location\" button, or use the country and city/area search, or enter your coordinates manually."
+msgstr "Um den Adhan zu berechnen, benötigen wir Ihren Standort. Sie können die Schaltfläche \"Meinen Standort finden\" verwenden, die Suche nach Land und Stadt/Gebiet nutzen oder Ihre Koordinaten manuell eingeben."
+
+#: src/utils/permission.ts:42
+msgid "To see notifications about adhan, we need your permission."
+msgstr "Um Benachrichtigungen über den Adhan anzuzeigen, benötigen wir Ihre Zustimmung."
+
+#: src/utils/permission.ts:217
+msgid "To stop playing adhan when you receive a call, we need to read your phone state. not allowing this permission simply disables the feature."
+msgstr "Um das Abspielen des Adhan bei einem Anruf zu stoppen, müssen wir Ihren Telefonstatus auslesen. Wenn Sie diese Berechtigung nicht zulassen, wird die Funktion einfach deaktiviert."
+
+#: src/utils/upcoming.ts:15
+msgid "Tomorrow"
+msgstr "Morgen"
+
+#: src/components/week_day_selector.tsx:17
+msgid "Tuesday"
+msgstr "Dienstag"
+
+#: src/screens/qibla_finder_map/index.tsx:116
+msgid "Turn Left"
+msgstr "Nach links bewegen"
+
+#: src/screens/qibla_finder_map/index.tsx:117
+msgid "Turn Right"
+msgstr "Nach rechts bewegen"
+
+#: src/components/qada_history_toggle.tsx:27
+msgid "Turn history off"
+msgstr "Verlauf deaktivieren"
+
+#: src/components/qada_history_toggle.tsx:27
+msgid "Turn history on"
+msgstr "Verlauf aktivieren"
+
+#: src/screens/settings_calculation_advanced/index.tsx:82
+msgid "Twilight Angle"
+msgstr "Dämmerungswinkel"
+
+#: src/adhan/calculation_methods.ts:44
+msgid "Umm al-Qura University, Makkah"
+msgstr "Universität Umm al-Qura, Mekka"
+
+#: src/adhan/calculation_methods.ts:86
+msgid "Union Organization Islamic de France"
+msgstr "Islamische Union Frankreichs"
+
+#: src/adhan/calculation_methods.ts:38
+msgid "University of Islamic Sciences, Karachi"
+msgstr "Universität für Islamische Wissenschaften, Karatschi"
+
+#: src/components/AutocompleteInput.tsx:199
+msgid "Unknown Error"
+msgstr "Unbekannter Fehler"
+
+#: src/screens/qibla_finder_compass/accuracy_indicator.tsx:30
+msgid "Unreliable"
+msgstr "Unzuverlässig"
+
+#: src/screens/settings_calculation_advanced/index.tsx:111
+msgid "Unresolved (default)"
+msgstr "Ungelöst (Standard)"
+
+#: src/screens/settings_display/language_settings.tsx:89
+msgid "Unsupported"
+msgstr "Ohne Unterstützung"
+
+#: src/screens/settings_calculation_advanced/index.tsx:45
+msgid "Up"
+msgstr "Nach oben"
+
+#. notification title
+#: src/tasks/set_pre_alarm.ts:46
+msgid "Upcoming alarm"
+msgstr "Bevorstehender Alarm"
+
+#: src/tasks/set_update_widgets_alarms.ts:40
+msgid "Updating widgets"
+msgstr "Widgets aktualisieren"
+
+#: src/screens/settings_display/time_format_settings.tsx:13
+msgid "Use 24-Hour format"
+msgstr "Das 24-Stunden-Format verwenden"
+
+#: src/screens/qibla_finder/index.tsx:103
+msgid "Use Compass"
+msgstr "Kompass verwenden"
+
+#: src/screens/qibla_finder/index.tsx:100
+msgid "Use Map"
+msgstr "Karte verwenden"
+
+#: src/screens/settings_fix_common_problems/adaptive_charging_toggle.tsx:26
+msgid "Use a different alarm type?"
+msgstr "Einen anderen Alarmtyp verwenden?"
+
+#: src/screens/settings_widget/index.tsx:88
+#: src/screens/settings_widget/index.tsx:103
+msgid "Use adaptive theme?"
+msgstr "Adaptives Thema verwenden?"
+
+#: src/screens/settings_notifications_advanced/prefer_headphone_setting.tsx:22
+msgid "Use headphones when available?"
+msgstr "Kopfhörer verwenden, wenn verfügbar?"
+
+#: src/screens/settings_location/location_stack.tsx:32
+msgid "Using Coordinates"
+msgstr "Koordinaten verwenden"
+
+#: src/screens/settings_location/location_stack.tsx:20
+msgid "Using GPS"
+msgstr "GPS verwenden"
+
+#: src/screens/settings_location/location_stack.tsx:24
+msgid "Using Search"
+msgstr "Suche verwenden"
+
+#: src/screens/settings_about/index.tsx:31
+msgid "Version"
+msgstr "Version"
+
+#: src/screens/settings_notifications/vibration_setting.tsx:19
+msgid "Vibration Mode"
+msgstr "Vibrationsmodus"
+
+#: src/screens/settings_notifications_advanced/volume_button_setting.tsx:22
+msgid "Volume button stops adhan"
+msgstr "Lautstärketaste stoppt Adhan"
+
+#: src/constants/notification.ts:33
+msgid "WIDGET_CHANNEL_NAME"
+msgstr "Widget"
+
+#: src/constants/notification.ts:37
+msgid "WIDGET_UPDATE_CHANNEL_NAME"
+msgstr "Widget-Aktualisierung"
+
+#: src/screens/intro/slides/welcome.tsx:12
+msgid "We'll help you do them quickly."
+msgstr "Wir helfen Ihnen dabei, sie schnell zu erledigen."
+
+#: src/components/week_day_selector.tsx:20
+msgid "Wednesday"
+msgstr "Mittwoch"
+
+#: src/screens/intro/intro.tsx:24
+msgid "Welcome"
+msgstr "Willkommen"
+
+#: src/screens/settings_display/number_format_settings.tsx:29
+msgid "Western Arabic"
+msgstr "Westarabisch"
+
+#: src/screens/settings_notifications_advanced/dont_turn_on_screen.tsx:16
+msgid "When enabled, the screen will remain off when adhan or reminder starts playing, and alarm screen won't be shown"
+msgstr "Wenn diese Funktion aktiviert ist, bleibt der Bildschirm ausgeschaltet, wenn der Adhan oder die Erinnerung abgespielt wird. Der Alarmbildschirm wird nicht angezeigt"
+
+#: src/screens/settings_notifications_advanced/prefer_headphone_setting.tsx:26
+msgid "When enabled, when using headphones, all audio will play only on headphones."
+msgstr "Wenn diese Option aktiviert ist, werden bei der Verwendung von Kopfhörern alle Audiosignale nur über die Kopfhörer wiedergegeben."
+
+#: src/screens/qibla_finder/index.tsx:65
+msgid "Wifi"
+msgstr "Wi-Fi"
+
+#: src/screens/settings_adhan/adhan_list_item.tsx:112
+#: src/utils/dialogs.ts:20
+msgid "Yes"
+msgstr "Ja"
+
+#: src/screens/qibla_finder_map/index.tsx:276
+msgid "You are facing Kaaba"
+msgstr "Sie stehen in Richtung der Kaaba"
+
+#: src/screens/qibla_finder_map/index.tsx:277
+msgid "You are not facing Kaaba"
+msgstr "Sie stehen nicht in Richtung der Kaaba"
+
+#: src/screens/settings_fix_common_problems/index.tsx:87
+msgid "You can access your device Power Manager using the button below."
+msgstr "Über die untere Schaltfläche können Sie auf die Energieverwaltung Ihres Geräts zugreifen."
+
+#: src/screens/settings_location/location_coordinates.tsx:137
+msgid "You can also paste coords from clipboard"
+msgstr "Sie können die Koordinaten auch aus der Zwischenablage einfügen"
+
+#: src/screens/settings_display/calendar_lunar_settings.tsx:23
+msgid "You can change the language used for lunar calendar"
+msgstr "Sie können die für den Mondkalender verwendete Sprache ändern"
+
+#: src/screens/settings_notifications_advanced/custom_upcoming_time_setting.tsx:41
+msgid "You can change when the upcoming alarm notification is sent before adhan or reminder"
+msgstr "Sie können festlegen, wann die Benachrichtigung über einen bevorstehenden Alarm vor dem Adhan oder der Erinnerung gesendet wird"
+
+#: src/screens/settings_widget/city_name_pos_settings.tsx:19
+msgid "You can choose to replace one of calendars with your current location"
+msgstr "Sie können wählen, ob Sie einen der Kalender durch Ihren aktuellen Standort ersetzen möchten"
+
+#: src/screens/settings_display/hide_prayer_settings.tsx:49
+msgid "You can hide prayer times you don't want to see in the main screen here:"
+msgstr "Hier können Sie die Gebetszeiten ausblenden, die Sie nicht auf dem Hauptbildschirm sehen möchten:"
+
+#: src/screens/settings_widget/hide_widget_prayer_settings.tsx:82
+msgid "You can hide prayer times you don't want to see in the widget here:"
+msgstr "Sie können die Gebetszeiten, die Sie nicht sehen möchten, hier ausblenden:"
+
+#: fastlane/update/update.ts:47
+#: website/src/_includes/home.tsx:83
+msgid "You can search for your location offline Or use GPS"
+msgstr "Sie können offline nach Ihrem Standort suchen oder GPS verwenden"
+
+#: website/src/_includes/privacy-policy.tsx:66
+msgid "You should have received a copy of the GNU Affero General Public License along with this program. If not, see https://www.gnu.org/licenses/."
+msgstr "Sie sollten zusammen mit diesem Programm eine Kopie der GNU Affero General Public License erhalten haben. Falls nicht, siehe https://www.gnu.org/licenses/."
+
+#: src/components/audio_picker.tsx:84
+msgid "Your sounds"
+msgstr "Deine Töne"
+
+#: src/assets/adhan_entries.ts:22
+msgid "abdul_basit_abdus_samad"
+msgstr "Abdul-Basit Abdus-Samad"
+
+#: src/screens/settings_about/index.tsx:48
+msgid "about.credits"
+msgstr ""
+"Alle Urheberrechte für Adhan-Stimmen gehören ihren jeweiligen Eigentümern.\n"
+"Besonderer Dank geht an translation.io (lingui.js) für ihre wunderbaren Dienste.\n"
+"Dank an alle Open-Source-Community-Mitglieder, die all diese wunderbaren Bibliotheken und diese App möglich gemacht haben."
+
+#: src/screens/settings_about/index.tsx:56
+msgid "about.credits.google"
+msgstr "Die meisten in der App verwendeten Icons stammen von Google Material Icons."
+
+#. screen title
+#: src/navigation/types.ts:114
+msgid "about_settings"
+msgstr "Über"
+
+#. shown under adjustment accordion in calculation settings
+#: src/screens/settings_calculation/adjustment_settings.tsx:17
+msgid "adjustment.hint"
+msgstr "Anzahl der Minuten, die zu den berechneten Zeiten hinzugefügt werden"
+
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:216
+msgid "after"
+msgstr "nach"
+
+#: src/utils/date.ts:516
+msgid "ago"
+msgstr "vergangen"
+
+#: src/adhan/prayer.ts:52
+msgid "asr.prayer"
+msgstr "Asr"
+
+#. screen title
+#: src/navigation/types.ts:55
+msgid "backup_settings"
+msgstr "Sicherung"
+
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:215
+msgid "before"
+msgstr "vor"
+
+#. screen title
+#: src/navigation/types.ts:90
+msgid "calculation_adjustments_settings"
+msgstr "Einstellungen"
+
+#. screen title
+#: src/navigation/types.ts:95
+msgid "calculation_advanced_settings"
+msgstr "Erweiterte Berechnungseinstellungen"
+
+#. screen title
+#: src/navigation/types.ts:85
+msgid "calculation_settings"
+msgstr "Berechnung"
+
+#. in religious context
+#: src/screens/qada_counter/counter_view.tsx:15
+msgid "counter.fast"
+msgstr "Fasten"
+
+#: src/utils/date.ts:8
+msgid "date.day"
+msgstr "Tag"
+
+#: src/utils/date.ts:12
+msgid "date.hour"
+msgstr "Stunde"
+
+#: src/utils/date.ts:16
+msgid "date.minute"
+msgstr "Minute"
+
+#: src/utils/date.ts:20
+msgid "date.second"
+msgstr "Sekunde"
+
+#. screen title
+#: src/navigation/types.ts:119
+msgid "dev_settings"
+msgstr "Entwickler"
+
+#: src/adhan/prayer.ts:48
+msgid "dhuhr.prayer"
+msgstr "Dhuhr"
+
+#. screen title
+#: src/navigation/types.ts:60
+msgid "display_settings"
+msgstr "Anzeige"
+
+#: src/adhan/prayer.ts:40
+msgid "fajr.prayer"
+msgstr "Fajr"
+
+#. Title of the page where you add your favorite locations for faster switch
+#: src/navigation/types.ts:141
+msgid "favorite_location"
+msgstr "Lieblingsorte"
+
+#: src/screens/settings_display/number_format_settings.tsx:21
+msgid "forces all numbers to be in the selected system"
+msgstr "Erzwingt, dass alle Nummern im ausgewählten System sind"
+
+#: src/screens/qibla_finder_compass/index.tsx:150
+msgid "from North"
+msgstr "aus dem Norden"
+
+#: src/screens/qibla_finder_compass/index.tsx:161
+msgid "from settings"
+msgstr "aus den Einstellungen"
+
+#. screen title
+#: src/navigation/types.ts:50
+msgid "fullscreen_alarm"
+msgstr "Adhan abspielen"
+
+#. shown under adjustment accordion in calculation settings
+#: src/screens/settings_calculation/adjustment_settings.tsx:45
+msgid "hijri.adjustment.hint"
+msgstr "Anzahl der Tage, die dem Mondkalender hinzugefügt werden"
+
+#: src/navigation/types.ts:42
+msgid "home"
+msgstr "Startseite"
+
+#: src/screens/settings_notifications/dont_notify_upcoming_setting.tsx:29
+msgid "if enabled, a notification will be shown around one hour before any prayer time or reminder that has sound"
+msgstr "wenn aktiviert, wird eine Benachrichtigung etwa eine Stunde vor einer Gebetszeit oder einer Erinnerung mit Ton angezeigt"
+
+#: src/navigation/types.ts:38
+msgid "intro"
+msgstr "Einleitung"
+
+#: src/screens/settings_display/hide_prayer_settings.tsx:56
+#: src/screens/settings_widget/hide_widget_prayer_settings.tsx:89
+msgid "is prayer time hidden?"
+msgstr "Ist die Gebetszeit versteckt?"
+
+#: src/adhan/prayer.ts:64
+msgid "isha.prayer"
+msgstr "Isha"
+
+#: src/utils/date.ts:516
+msgid "later"
+msgstr "später"
+
+#. screen title
+#: src/navigation/types.ts:65
+msgid "location_settings"
+msgstr "Standort"
+
+#: src/adhan/prayer.ts:60
+msgid "maghrib.prayer"
+msgstr "Maghrib"
+
+#: src/assets/adhan_entries.ts:18
+msgid "masjid_an_nabawi"
+msgstr "Masjid an-Nabawi"
+
+#: src/screens/settings_reminders/edit_reminder_modal.tsx:196
+msgid "minutes"
+msgstr "Minuten"
+
+#: src/assets/adhan_entries.ts:30
+msgid "moazen_zade"
+msgstr "Moazen Zade"
+
+#: src/navigation/types.ts:147
+msgid "monthly_view"
+msgstr "Monatsansicht"
+
+#. screen title
+#: src/components/audio_picker.tsx:90
+#: src/components/prayer_adhan.tsx:45
+#: src/navigation/types.ts:80
+msgid "muezzin_settings"
+msgstr "Muezzin"
+
+#. screen title
+#: src/navigation/types.ts:75
+msgid "notification_advanced_settings"
+msgstr "Erweiterte Einstellungen"
+
+#. screen title
+#: src/navigation/types.ts:70
+msgid "notification_settings"
+msgstr "Benachrichtigung & Ton"
+
+#. Title of the page where you can count your Qada prayers and fast
+#: src/navigation/types.ts:136
+msgid "qada_counter"
+msgstr "Qada-Zähler"
+
+#: src/navigation/types.ts:132
+msgid "qibla_compass"
+msgstr "Qibla-Kompass"
+
+#: src/navigation/types.ts:124
+msgid "qibla_finder"
+msgstr "Ermittlung der Qibla"
+
+#: src/navigation/types.ts:128
+msgid "qibla_map"
+msgstr "Qibla-Karte"
+
+#: src/assets/adhan_entries.ts:26
+msgid "ragheb_mustafa_ghalwash"
+msgstr "Ragheb Mustafa Ghalwash"
+
+#. screen title
+#: src/navigation/types.ts:109
+msgid "reminders_settings"
+msgstr "Erinnerungen"
+
+#: src/navigation/types.ts:46
+msgid "settings"
+msgstr "Einstellungen"
+
+#: src/screens/settings_widget/index.tsx:58
+msgid "should notification widget be shown?"
+msgstr "Soll das Benachrichtigungs-Widget angezeigt werden?"
+
+#: src/screens/settings_display/hide_prayer_setting.tsx:34
+#: src/screens/settings_widget/hide_widget_prayer_settings.tsx:39
+msgid "should {prayerName} be hidden?"
+msgstr "Soll das {prayerName}-Gebet ausgeblendet werden?"
+
+#: src/utils/ramadan.ts:53
+msgid "since the app's calendar is pre-calculated and not based on moon sightings, it may show incorrect date for the start and the end of Ramadan."
+msgstr "Der Kalender der App ist vorberechnet und basiert nicht auf der Mondsichtung, weswegen möglicherweise ein falsches Anfangs- und Enddatum für den Ramadan angezeigt wird."
+
+#: src/adhan/prayer.ts:68
+msgid "sunnah.midnight"
+msgstr "Mitternacht"
+
+#: src/adhan/prayer.ts:72
+msgid "sunnah.tahajjud"
+msgstr "Tahajjud"
+
+#: src/adhan/prayer.ts:44
+msgid "sunrise"
+msgstr "Sonnenaufgang"
+
+#: src/adhan/prayer.ts:56
+msgid "sunset"
+msgstr "Sonnenuntergang"
+
+#. screen title
+#: src/navigation/types.ts:104
+msgid "widget_settings"
+msgstr "Widget-Einstellungen"
+
+#: src/screens/settings_reminders/reminder_item.tsx:35
+msgid "{durationInMinutes} min after {prayer}"
+msgstr "{durationInMinutes} Minuten nach dem {prayer}-Gebet"
+
+#: src/screens/settings_reminders/reminder_item.tsx:34
+msgid "{durationInMinutes} min before {prayer}"
+msgstr "{durationInMinutes} Minuten vor dem {prayer}-Gebet"
+
+#: src/screens/settings_notifications/notification_setting.tsx:186
+msgid "{prayerName} notification will be shown"
+msgstr "{prayerName}-Benachrichtigung wird angezeigt"
+
+#: src/screens/settings_notifications/notification_setting.tsx:251
+msgid "{prayerName} sound will be played"
+msgstr "Der Ton für das {prayerName}-Gebet wird abgespielt"
