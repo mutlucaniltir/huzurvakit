@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "871616944863",
+    "project_id": "huzurvakit-503cc",
+    "storage_bucket": "huzurvakit-503cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871616944863:android:4ae118c0ae37a3b99aa76a",
+        "android_client_info": {
+          "package_name": "com.orontes.huzurvakit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGAz6a-bOrI3MlqwCe8jB_sXzSnnpOIoc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
